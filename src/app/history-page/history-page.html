@@ -1,0 +1,17 @@
+<h2>Game History</h2>
+  @if(historyService.data.length > 0){
+    <ol>
+      @for(rollData of historyService.data; track $index){
+        <li>
+          {{rollData.values.join(' + ')}} = {{rollData.total}}
+        </li>
+      }
+    </ol>
+  }@else{
+    <p>
+      The History is Empty
+    </p>
+  }
+<p>
+  <a routerLink="/game">Dice Game</a>
+</p>
