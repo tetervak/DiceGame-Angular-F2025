@@ -1,4 +1,4 @@
-import {Component, Input} from '@angular/core';
+import {Component, input, Input, InputSignal, signal, Signal} from '@angular/core';
 import {DatePipe} from '@angular/common';
 
 @Component({
@@ -10,6 +10,6 @@ import {DatePipe} from '@angular/common';
   styleUrl: './my-footer.css'
 })
 export class MyFooter {
- today: Date = new Date();
- @Input() name: string = "Sheridan College";
+ today: Signal<Date> = signal(new Date());
+  name: InputSignal<string> = input<string>("Sheridan College");
 }

@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import {Component, signal, WritableSignal} from '@angular/core';
 import {RouterLink} from '@angular/router';
 import {HistoryService} from '../history-service';
+import {RollData} from '../roll-data';
 
 @Component({
   selector: 'app-history-page',
@@ -11,6 +12,10 @@ import {HistoryService} from '../history-service';
   styleUrl: './history-page.css'
 })
 export class HistoryPage {
-    constructor(public historyService: HistoryService) {
+
+    history: WritableSignal<RollData[]> = signal([])
+
+    constructor(historyService: HistoryService) {
+      this.history.set(historyService.data)
     }
 }

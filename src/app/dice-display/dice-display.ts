@@ -1,4 +1,4 @@
-import {Component, Input} from '@angular/core';
+import {Component, input, Input, InputSignal} from '@angular/core';
 
 @Component({
   selector: 'app-dice-display',
@@ -7,5 +7,5 @@ import {Component, Input} from '@angular/core';
   styleUrl: './dice-display.css'
 })
 export class DiceDisplay {
- @Input() values: number[] | undefined;
+ values: InputSignal<number[] | undefined> = input<number[] | undefined>(undefined);
 }

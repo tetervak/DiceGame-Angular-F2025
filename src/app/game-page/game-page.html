@@ -9,10 +9,10 @@
       <option value="4">Four</option>
     </select>
   </p>
-  @if (rollData != undefined){
-    <app-dice-display [values]="rollData.values"></app-dice-display>
+  @if (rollData() != undefined){
+    <app-dice-display [values]="rollData()?.values"></app-dice-display>
     <p>
-      Total: {{rollData.total}}
+      Total: {{rollData()?.total}}
     </p>
   }
   <p>

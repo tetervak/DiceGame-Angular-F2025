@@ -1,7 +1,7 @@
 <h2>Game History</h2>
-  @if(historyService.data.length > 0){
+  @if(history().length > 0){
     <ol>
-      @for(rollData of historyService.data; track $index){
+      @for(rollData of history(); track $index){
         <li>
           {{rollData.values.join(' + ')}} = {{rollData.total}}
         </li>
