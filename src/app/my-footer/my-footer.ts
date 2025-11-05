@@ -1,4 +1,4 @@
-import {Component, input, Input, InputSignal, signal, Signal} from '@angular/core';
+import {Component, input, InputSignal, signal, Signal} from '@angular/core';
 import {DatePipe} from '@angular/common';
 
 @Component({
